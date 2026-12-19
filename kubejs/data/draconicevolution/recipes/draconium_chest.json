@@ -6,38 +6,38 @@
   "catalyst": {
     "item": "minecraft:chest"
   },
-  "total_energy": 20000000,
+  "total_energy": 2000000,
   "tier": "DRACONIUM",
   "ingredients": [
     {
-      "item": "mysticalagriculture:supremium_furnace"
+      "item": "ironfurnaces:netherite_furnace"
     },
     {
       "item": "draconicevolution:draconium_core"
     },
     {
-      "item": "mysticalagriculture:supremium_furnace"
+      "item": "ironfurnaces:netherite_furnace"
     },
     {
       "item": "draconicevolution:draconium_core"
     },
     {
-      "item": "mysticalagriculture:supremium_furnace"
+      "item": "ironfurnaces:netherite_furnace"
     },
     {
-      "item": "extendedcrafting:basic_table"
+      "item": "mana-and-artifice:construct_workbench"
     },
     {
-      "item": "mysticalagriculture:supremium_furnace"
+      "item": "ironfurnaces:netherite_furnace"
     },
     {
-      "item": "expandedstorage:netherite_chest"
+      "tag": "forge:storage_blocks/draconium"
     },
     {
-      "item": "mysticalagriculture:supremium_furnace"
+      "item": "ironfurnaces:netherite_furnace"
     },
     {
-      "item": "extendedcrafting:basic_table"
+      "item": "minecraft:crafting_table"
     }
   ]
 }
