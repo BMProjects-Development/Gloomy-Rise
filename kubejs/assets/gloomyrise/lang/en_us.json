@@ -904,6 +904,17 @@
     "gloomyrise.hightech2.quests32.description0": "It is needed to create storage cells.",
     "gloomyrise.hightech2.quests33.description0": "It stores items in the network. It stores more items than the previous cell.",
 	
+	"gloomyrise.hightech2.quests34.description0": "It stores mana in the network.",
+	"gloomyrise.hightech2.quests35.description0": "It stores mana in the network. It stores more mana than the previous cell.",
+	"gloomyrise.hightech2.quests36.description0": "It stores mana in the network. It stores more mana than the previous cell.",
+	"gloomyrise.hightech2.quests37.description0": "It stores mana in the network. It stores more mana than the previous cell.",
+	"gloomyrise.hightech2.quests38.description0": "It is needed to create mana cells.",
+	"gloomyrise.hightech2.quests39.description0": "It is needed to create mana cells.",
+	"gloomyrise.hightech2.quests40.description0": "It is needed to create mana cells.",
+	"gloomyrise.hightech2.quests41.description0": "It is needed to create mana cells.",
+	"gloomyrise.hightech2.quests42.description0": "In addition to the ones listed above, this pack also includes 256k, 1M, 4M, 16M, 64M, 256M, and 1G variants.",
+	"gloomyrise.hightech2.quests43.description0": "In addition to the ones listed above, this pack also includes 256k, 1M, 4M, 16M, 64M, 256M, and 1G variants.",
+	
 	"gloomyrise.chpters_group.initial_progression": "&aEarly Game",
 	"gloomyrise.chpters_group.enchanced_progression": "&aLate Game",
 	"gloomyrise.chpters_group.last_stage": "&aFinale",
