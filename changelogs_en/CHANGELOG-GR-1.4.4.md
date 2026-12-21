@@ -32,10 +32,9 @@ The full changelog is listed below.
 ## :two: Recipes
 
 <details>
-<summary>Changed (2)</summary>
+<summary>Changed (1)</summary>
 
 1. Fixed the Draconic Chest recipe ([Issue #8](https://github.com/BMProjects-Development/Gloomy-Rise/issues/8))
-2. Added a quest line for mana storage cells
 
 </details>
 
