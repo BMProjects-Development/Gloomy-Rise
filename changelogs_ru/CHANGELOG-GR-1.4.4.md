@@ -35,7 +35,6 @@
 <summary>Изменено (1)</summary>
 
 1. Исправлен крафт дракониевого сундука ([Issue #8](https://github.com/BMProjects-Development/Gloomy-Rise/issues/8))
-2. Добавлена ветка квестов для мана ячеек хранилища
 
 </details>
 
