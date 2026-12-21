@@ -1,4 +1,4 @@
-# :exclamation: [Gloomy Rise](https://www.curseforge.com/minecraft/modpacks/gloomyrise) — Update 1.4.4
+# :exclamation: [Gloomy Rise](https://www.curseforge.com/minecraft/modpacks/gloomyrise) - Update 1.4.4
 
 ---
 
