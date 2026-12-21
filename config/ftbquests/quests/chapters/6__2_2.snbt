@@ -566,9 +566,10 @@
 			}]
 		}
 		{
-			x: 7.5d
-			y: -3.0d
-			description: ["{gloomyrise.hightech2.quests24.description0}"]
+			x: 8.0d
+			y: -4.5d
+			subtitle: "{gloomyrise.hightech2.quests24.description0}"
+			description: [""]
 			hide_dependency_lines: true
 			dependencies: ["302A14893184E904"]
 			id: "5916045CBA46BA39"
@@ -605,8 +606,9 @@
 		}
 		{
 			x: 9.0d
-			y: -3.5d
-			description: ["{gloomyrise.hightech2.quests27.description0}"]
+			y: -4.0d
+			subtitle: "{gloomyrise.hightech2.quests27.description0}"
+			description: [""]
 			dependencies: ["5916045CBA46BA39"]
 			id: "7BFB8B4CE0B07B75"
 			tasks: [{
@@ -621,8 +623,9 @@
 		}
 		{
 			x: 7.5d
-			y: -1.5d
-			description: ["{gloomyrise.hightech2.quests28.description0}"]
+			y: -3.5d
+			subtitle: "{gloomyrise.hightech2.quests28.description0}"
+			description: [""]
 			dependencies: ["5916045CBA46BA39"]
 			id: "33B28E222354F361"
 			tasks: [{
@@ -632,9 +635,10 @@
 			}]
 		}
 		{
-			x: 6.0d
-			y: -2.0d
-			description: ["{gloomyrise.hightech2.quests29.description0}"]
+			x: 6.5d
+			y: -4.0d
+			subtitle: "{gloomyrise.hightech2.quests29.description0}"
+			description: [""]
 			dependencies: ["33B28E222354F361"]
 			id: "49941C35085F4C0B"
 			tasks: [{
@@ -648,9 +652,10 @@
 			}]
 		}
 		{
-			x: 9.0d
-			y: -0.5d
-			description: ["{gloomyrise.hightech2.quests30.description0}"]
+			x: 8.5d
+			y: -2.0d
+			subtitle: "{gloomyrise.hightech2.quests30.description0}"
+			description: [""]
 			dependencies: ["70638D98D093BC9F"]
 			id: "13E3871CB9CF14D1"
 			tasks: [{
@@ -665,8 +670,9 @@
 		}
 		{
 			x: 7.5d
-			y: 0.0d
-			description: ["{gloomyrise.hightech2.quests31.description0}"]
+			y: -2.5d
+			subtitle: "{gloomyrise.hightech2.quests31.description0}"
+			description: [""]
 			dependencies: ["33B28E222354F361"]
 			id: "70638D98D093BC9F"
 			tasks: [{
@@ -676,9 +682,10 @@
 			}]
 		}
 		{
-			x: 7.5d
-			y: 1.5d
-			description: ["{gloomyrise.hightech2.quests32.description0}"]
+			x: 7.0d
+			y: -1.5d
+			subtitle: "{gloomyrise.hightech2.quests32.description0}"
+			description: [""]
 			dependencies: ["70638D98D093BC9F"]
 			id: "0E8EF9B1B64084C5"
 			tasks: [{
@@ -689,8 +696,9 @@
 		}
 		{
 			x: 6.0d
-			y: 1.0d
-			description: ["{gloomyrise.hightech2.quests33.description0}"]
+			y: -2.0d
+			subtitle: "{gloomyrise.hightech2.quests33.description0}"
+			description: [""]
 			dependencies: ["0E8EF9B1B64084C5"]
 			id: "640BC9B93F25E34C"
 			tasks: [{
@@ -745,6 +753,139 @@
 					Count: 1b
 					tag: { }
 				}
+			}]
+		}
+		{
+			x: 8.5d
+			y: -0.5d
+			subtitle: "{gloomyrise.hightech2.quests38.description0}"
+			id: "70838B2146A892D6"
+			tasks: [{
+				id: "54CBAA7AD4C55D36"
+				type: "item"
+				item: "botania_applie:mana_storage_component_1k"
+			}]
+		}
+		{
+			x: 8.0d
+			y: 0.5d
+			subtitle: "{gloomyrise.hightech2.quests39.description0}"
+			dependencies: ["70838B2146A892D6"]
+			id: "7575BF2257D32239"
+			tasks: [{
+				id: "6C71D9D0D5012050"
+				type: "item"
+				item: "botania_applie:mana_storage_component_4k"
+			}]
+		}
+		{
+			x: 8.0d
+			y: 1.5d
+			subtitle: "{gloomyrise.hightech2.quests40.description0}"
+			dependencies: ["7575BF2257D32239"]
+			id: "01C845A1D6F6B602"
+			tasks: [{
+				id: "6B43746A08A1039B"
+				type: "item"
+				item: "botania_applie:mana_storage_component_16k"
+			}]
+		}
+		{
+			x: 7.5d
+			y: 2.5d
+			subtitle: "{gloomyrise.hightech2.quests41.description0}"
+			dependencies: ["01C845A1D6F6B602"]
+			id: "7A46E89190D08F4B"
+			tasks: [{
+				id: "0CB25A64DE9FC310"
+				type: "item"
+				item: "botania_applie:mana_storage_component_64k"
+			}]
+		}
+		{
+			x: 9.5d
+			y: 0.0d
+			subtitle: "{gloomyrise.hightech2.quests34.description0}"
+			dependencies: ["70838B2146A892D6"]
+			id: "31A8D07AAA63298E"
+			tasks: [{
+				id: "59E19EB9CB0F7E54"
+				type: "item"
+				item: {
+					id: "botania_applie:mana_storage_cell_1k"
+					Count: 1b
+					tag: { }
+				}
+			}]
+		}
+		{
+			x: 7.0d
+			y: 0.0d
+			subtitle: "{gloomyrise.hightech2.quests35.description0}"
+			dependencies: ["7575BF2257D32239"]
+			id: "794136C841C4A0A1"
+			tasks: [{
+				id: "27C9E3C804D2A6E1"
+				type: "item"
+				item: {
+					id: "botania_applie:mana_storage_cell_4k"
+					Count: 1b
+					tag: { }
+				}
+			}]
+		}
+		{
+			x: 9.0d
+			y: 2.0d
+			subtitle: "{gloomyrise.hightech2.quests36.description0}"
+			dependencies: ["01C845A1D6F6B602"]
+			id: "6B094912CB235836"
+			tasks: [{
+				id: "1F58AA767E26056B"
+				type: "item"
+				item: {
+					id: "botania_applie:mana_storage_cell_16k"
+					Count: 1b
+					tag: { }
+				}
+			}]
+		}
+		{
+			x: 6.5d
+			y: 2.0d
+			subtitle: "{gloomyrise.hightech2.quests37.description0}"
+			dependencies: ["7A46E89190D08F4B"]
+			id: "69EAF746AD50F83C"
+			tasks: [{
+				id: "77C183E85DA148BB"
+				type: "item"
+				item: {
+					id: "botania_applie:mana_storage_cell_64k"
+					Count: 1b
+					tag: { }
+				}
+			}]
+		}
+		{
+			x: 8.5d
+			y: 3.5d
+			subtitle: "{gloomyrise.hightech2.quests43.description0}"
+			dependencies: ["7A46E89190D08F4B"]
+			id: "59B8716DE459E211"
+			tasks: [{
+				id: "1C57D83B04A13DBC"
+				type: "checkmark"
+			}]
+		}
+		{
+			x: 6.0d
+			y: -0.5d
+			subtitle: "{gloomyrise.hightech2.quests42.description0}"
+			dependencies: ["0E8EF9B1B64084C5"]
+			id: "53CD2380955E6288"
+			tasks: [{
+				id: "6E7FCABCCC3F9EFD"
+				type: "checkmark"
 			}]
 		}
 	]

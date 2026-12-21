@@ -904,6 +904,18 @@
     "gloomyrise.hightech2.quests32.description0": "Нужен для создания ячейки хранения и не только.",
     "gloomyrise.hightech2.quests33.description0": "Нужна для хранения предметов в МЭ сети. Хранит больше места, чем предыдущая ячейка.",
 	
+	"gloomyrise.hightech2.quests34.description0": "Нужна для хранения маны в МЭ сети.",
+	"gloomyrise.hightech2.quests35.description0": "Нужна для хранения маны в МЭ сети. Хранит больше места, чем предыдущая ячейка.",
+	"gloomyrise.hightech2.quests36.description0": "Нужна для хранения маны в МЭ сети. Хранит больше места, чем предыдущая ячейка.",
+	"gloomyrise.hightech2.quests37.description0": "Нужна для хранения маны в МЭ сети. Хранит больше места, чем предыдущая ячейка.",
+	"gloomyrise.hightech2.quests38.description0": "Нужен для создания ячейки хранения маны.",
+	"gloomyrise.hightech2.quests39.description0": "Нужен для создания ячейки хранения маны.",
+	"gloomyrise.hightech2.quests40.description0": "Нужен для создания ячейки хранения маны.",
+	"gloomyrise.hightech2.quests41.description0": "Нужен для создания ячейки хранения маны.",
+	"gloomyrise.hightech2.quests42.description0": "Помимо представленных выше, в сборке ещё есть варианты на 256k, 1M, 4M, 16M, 64M, 256M и 1G.",
+	"gloomyrise.hightech2.quests43.description0": "Помимо представленных выше, в сборке ещё есть варианты на 256k, 1M, 4M, 16M, 64M, 256M и 1G.",
+	
+	
 	"gloomyrise.chpters_group.initial_progression": "&aНачальное развитие",
 	"gloomyrise.chpters_group.enchanced_progression": "&aУсиленное развитие",
 	"gloomyrise.chpters_group.last_stage": "&aПоследний этап",

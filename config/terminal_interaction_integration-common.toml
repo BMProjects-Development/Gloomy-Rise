@@ -1,0 +1,6 @@
+
+[terminal]
+	#Server ticks between virtual resource updates (default: 10).
+	#Range: > 1
+	virtualResourceUpdateIntervalTicks = 10
+

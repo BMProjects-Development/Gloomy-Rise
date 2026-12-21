@@ -47,6 +47,9 @@
     "harvest_tool_new_line": false,
     "trapped_chest": true
   },
+  "botania_applie": {
+    "mana": true
+  },
   "waila": {
     "show_registry": false,
     "show_entity_hp": true,
