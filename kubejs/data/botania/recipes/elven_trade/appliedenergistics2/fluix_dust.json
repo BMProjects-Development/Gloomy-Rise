@@ -10,7 +10,8 @@
   ],
   "output": [
     {
-      "item": "appliedenergistics2:fluix_dust"
+      "item": "appliedenergistics2:fluix_dust",
+	  "count": 2
     }
   ]
 }
