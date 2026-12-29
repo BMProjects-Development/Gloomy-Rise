@@ -107,7 +107,7 @@ onEvent('recipes', event => {
   ], {
     W: Item.of('minecraft:potion', '{Potion:"minecraft:water"}'),
 	S: '#forge:sawdust'
-  })
+  }).replaceIngredient('minecraft:potion', 'minecraft:glass_bottle')
   
   
   event.remove({output: 'minecraft:firework_rocket'})	
