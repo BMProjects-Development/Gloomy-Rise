@@ -870,7 +870,7 @@
 					id: "3CC857D07C2A96EC"
 					type: "item"
 					title: "{gloomyrise.immersiveengineering.quests38.tasks1.title}"
-					item: "immersiveengineering:steel_scaffolding_grate_top"
+					item: "immersiveengineering:steel_scaffolding_standard"
 					count: 6L
 				}
 				{

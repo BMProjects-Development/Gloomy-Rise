@@ -585,7 +585,7 @@
 			tasks: [{
 				id: "6CD7BF9427C3AB7E"
 				type: "item"
-				item: "mana-and-artifice:book_of_rote"
+				item: "mana-and-artifice:spell_book"
 			}]
 		}
 		{
