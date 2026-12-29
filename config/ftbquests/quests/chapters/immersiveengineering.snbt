@@ -522,6 +522,7 @@
 						blueprint: "molds"
 					}
 				}
+				match_nbt: true
 			}]
 		}
 		{
@@ -542,6 +543,7 @@
 						blueprint: "components"
 					}
 				}
+				match_nbt: true
 			}]
 		}
 		{
