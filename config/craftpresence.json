@@ -30,7 +30,24 @@
     "fallbackDimensionIcon": "unknown",
     "dimensionData": {
       "default": {
-        "textOverride": "In the {dimension.name}"
+        "textOverride": "Exploring unknown realms",
+        "iconOverride": "unknown"
+      },
+      "overworld": {
+        "textOverride": "Exploring Gloomy Rise",
+        "iconOverride": "overworld"
+      },
+      "the_nether": {
+        "textOverride": "Exploring the Nether",
+        "iconOverride": "the_nether"
+      },
+      "the_end": {
+        "textOverride": "Exploring the End",
+        "iconOverride": "the_end"
+      },
+      "compact_world": {
+        "textOverride": "Inside a Compact Machine",
+        "iconOverride": "unknown"
       }
     }
   },
@@ -48,10 +65,12 @@
   },
   "statusMessages": {
     "mainMenuData": {
-      "textOverride": "In the Main Menu"
+      "textOverride": "In the Main Menu",
+      "iconOverride": "grass"
     },
     "loadingData": {
-      "textOverride": "Loading..."
+      "textOverride": "Loading Gloomy Rise",
+      "iconOverride": "grass"
     },
     "lanData": {
       "textOverride": "Playing on a LAN Server"
@@ -64,7 +83,7 @@
     }
   },
   "advancedSettings": {
-    "enablePerGui": false,
+    "enablePerGui": true,
     "enablePerItem": false,
     "enablePerEntity": false,
     "formatWords": true,
@@ -77,6 +96,14 @@
       "guiData": {
         "default": {
           "textOverride": "In {screen.name}"
+        },
+        "SelectWorldScreen": {
+          "textOverride": "Choosing a world",
+          "iconOverride": "grass"
+        },
+        "JoinMultiplayerScreen": {
+          "textOverride": "Joining a server",
+          "iconOverride": "grass"
         }
       }
     },
@@ -96,7 +123,7 @@
         }
       }
     },
-    "allowEndpointIcons": true,
+    "allowEndpointIcons": false,
     "serverIconEndpoint": "https://api.mcsrvstat.us/icon/{server.address.short}",
     "playerSkinEndpoint": "https://mc-heads.net/avatar/{getOrDefault(player.uuid.short, player.name)}",
     "allowDuplicatePackets": false,
@@ -118,20 +145,29 @@
       "activityType": 0,
       "statusDisplayType": 0,
       "partyPrivacy": 1,
-      "details": "Gloomy Rise · {getFirst(menu.message, dimension.message)}",
+      "details": "{getFirst(screen.message, menu.message, dimension.message)}",
       "detailsUrl": "",
-      "gameState": "{getOrDefault(server.message)}",
+      "gameState": "",
       "gameStateUrl": "",
       "appName": "",
       "largeImageKey": "{getFirst(menu.icon, dimension.icon)}",
-      "largeImageText": "{getFirst(menu.message, dimension.message)}",
+      "largeImageText": "{getFirst(screen.message, menu.message, dimension.message)}",
       "largeImageUrl": "",
-      "smallImageKey": "{getFirst(server.icon, pack.icon)}",
-      "smallImageText": "{getOrDefault(server.message)} {getOrDefault(pack.name)}",
+      "smallImageKey": "grass",
+      "smallImageText": "Gloomy Rise",
       "smallImageUrl": "",
       "startTimestamp": "{data.general.time}",
       "endTimestamp": "",
-      "buttons": {}
+      "buttons": {
+        "discord": {
+          "label": "Join our Discord",
+          "url": "https://discord.gg/9GWKBVw3Ty"
+        },
+        "curseforge": {
+          "label": "Download on CurseForge",
+          "url": "https://www.curseforge.com/minecraft/modpacks/gloomyrise"
+        }
+      }
     },
     "dynamicIcons": {},
     "dynamicVariables": {
