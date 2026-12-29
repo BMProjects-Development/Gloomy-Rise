@@ -1,0 +1,10 @@
+
+[items]
+	enable_mana_cell_housing = false
+	enable_mana_storage_components = true
+
+[channel_spark]
+	#Maximum distance between adjacent channel sparks; intermediate sparks relay the network.
+	#Range: 1 ~ 4096
+	transfer_radius = 36
+
