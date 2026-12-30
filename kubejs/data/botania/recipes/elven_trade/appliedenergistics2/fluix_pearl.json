@@ -2,7 +2,7 @@
   "type": "botania:elven_trade",
   "ingredients": [
     {
-      "item": "botania:mana_pearl"
+      "item": "botania:quartz_mana"
     },
     {
       "item": "appliedenergistics2:fluix_dust"

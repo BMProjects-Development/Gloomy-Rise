@@ -759,6 +759,8 @@
 			x: 8.5d
 			y: -0.5d
 			subtitle: "{gloomyrise.hightech2.quests38.description0}"
+			hide_dependency_lines: true
+			dependencies: ["302A14893184E904"]
 			id: "70838B2146A892D6"
 			tasks: [{
 				id: "54CBAA7AD4C55D36"
